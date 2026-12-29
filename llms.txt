@@ -15,6 +15,7 @@ Collage.ink is a daily participatory artwork. Each UTC day opens one square Canv
 - Tokenomics: https://collage.ink/tokenomics
 - Whitepaper: https://collage.ink/whitepaper
 - Docs: https://collage.ink/docs
+- Archive: https://collage.ink/archive
 - About: https://collage.ink/about
 - Terms of Use: https://collage.ink/terms
 - Privacy Policy: https://collage.ink/privacy
@@ -24,6 +25,6 @@ Collage.ink is a daily participatory artwork. Each UTC day opens one square Canv
 ## API
 - Base: https://collage-api.houseartbase.workers.dev
 - GET /state returns current Canvas state including mark count.
-- GET /strokes returns saved strokes for current Canvas.
-- POST /mark saves one mark. JSON body: {"points": [[x, y], ...], "color": "#6d28e8", "size": 24}. Points are normalised to a 0..1000 square. Size is one of 14, 24, 36.
+- GET /strokes returns saved strokes for current Canvas. Add ?canvas=N for a closed Canvas.
+- POST /mark saves one mark. JSON body: {"points": [[x, y], ...], "color": "#6d28e8", "size": 24, "wallet": "0x..."}. Points are normalised to a 0..1000 square. Size is one of 14, 24, 36.
 - Agents must save a mark only on explicit instruction from a person, once per day for that person.
