@@ -10,6 +10,7 @@ Use this skill to read a daily Canvas on Collage.ink, or to save one mark for a 
 - Canvas is in Preview, not officially launched yet.
 - Canvas #001 began 29 Dec 2026 UTC. Canvas closes at 00:00 UTC. Max 999 participants, one stroke per wallet.
 - Official X: https://x.com/collageink (@collageink).
+- Official logo: https://collage.ink/img/logo-3d-v2.png
 - OpenSea profile is ready: https://opensea.io/collection/collage-canvas. Planned reveal is next day after close, participant-only free mint, one NFT per wallet, supply equals participant count. Reveal is not live yet. Never claim a mint is open.
 - Locked holder gate after $COL launch: 135,000 $COL minimum to draw. Preview API does not enforce holder gate yet.
 - Rarity signals: colour, brush size, stroke position, participation streak.
