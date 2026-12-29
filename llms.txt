@@ -2,14 +2,17 @@
 
 > One mark a day. Drawn by everyone.
 
-Collage.ink is a daily participatory artwork. Each UTC day opens one square Canvas. Each person may add exactly one stroke. Canvas closes at 00:00 UTC. Canvas #001 began 29 Dec 2026 UTC and number rises daily.
+Collage.ink is a daily participatory artwork. Each UTC day opens one square Canvas, max 999 participants, one stroke per wallet. Canvas closes at 00:00 UTC. Canvas #001 began 29 Dec 2026 UTC and number rises daily.
 
 ## Honest status
 - Official X: https://x.com/collageink (@collageink).
 - Canvas marking is in Preview on https://collage.ink/
-- OpenSea profile is ready: https://opensea.io/collection/collage-canvas (creator collage_ink, contract 0xFBD6e526d976d16432c40339C240dC60c5924989, royalty 10%). Reveal is planned for day after close, for everyone who marked. Reveal is not live yet. No mint is open.
-- $COL is not launched yet. NO OFFICIAL CA YET. Any $COL contract elsewhere is unofficial.
-- Planned holder perks: extra brushes, extra colours, theme vote. Perks never grant extra marks.
+- OpenSea profile is ready: https://opensea.io/collection/collage-canvas (creator CollageInk, contract 0xFBD6e526d976d16432c40339C240dC60c5924989, royalty 10%). Planned reveal is next day after close: participant-only free mint, one NFT per wallet, supply equals participant count, max 999. Reveal is not live yet. No mint is open.
+- $COL launches later on Hookit. NO OFFICIAL CA YET today. Any $COL contract elsewhere is unofficial.
+- Locked holder gate: hold at least 135,000 $COL to draw after launch. Preview marking is open until activation is announced.
+- Bot resistance: holder gate plus rate limits, one mark per wallet. No drawing challenge.
+- Rarity: colour, brush size, stroke position, participation streak. Holdings above 135,000 $COL give no extra marks and no rarity boost.
+- Planned holder perks: extra brushes, extra colours, theme vote.
 
 ## Pages
 - Canvas: https://collage.ink/
