@@ -34,7 +34,7 @@
       <a href="/docs">Docs</a>
       <a href="/about">About</a>
     </nav>
-    <div class="live"><i></i><span class="live-word">Canvas&nbsp;</span><span data-canvas-no>#001</span> &middot; <b>LIVE</b></div>
+    <div class="live"><i></i><span class="live-word">Canvas&nbsp;</span><span data-canvas-no>#001</span> &middot; <b>Preview</b></div>
     <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
   </div>
   <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
@@ -56,7 +56,7 @@
 
     <h2>Marking guide</h2>
     <ul>
-      <li>Open <a href="/">Canvas</a> and wait for live marks to load.</li>
+      <li>Open <a href="/">Canvas</a> and wait for Preview marks to load.</li>
       <li>Pick one of six colours: violet, green, ink, coral, yellow, sky.</li>
       <li>Pick one of three brush sizes.</li>
       <li>Draw one stroke with finger, mouse, or stylus. A single tap makes a dot.</li>
@@ -70,7 +70,7 @@
     <p>Base URL: <code>https://collage-api.houseartbase.workers.dev</code></p>
     <h3>Read state</h3>
     <pre>GET /state</pre>
-    <p>Returns live Canvas state, including mark count. Home page shows a dash instead of a number when state cannot load, never a made-up count.</p>
+    <p>Returns current Canvas state, including mark count. Home page shows a dash instead of a number when state cannot load, never a made-up count.</p>
     <h3>Read strokes</h3>
     <pre>GET /strokes</pre>
     <p>Returns saved strokes for current Canvas. Home page redraws each stroke over base artwork.</p>
@@ -92,7 +92,7 @@ Content-Type: application/json
     <ul>
       <li>Already marked today: server rejects a second mark and page explains clearly.</li>
       <li>API unreachable: page keeps your stroke on screen and asks you to try again soon.</li>
-      <li>Live count unavailable: page shows a dash, never a fake number.</li>
+      <li>Mark count unavailable: page shows a dash, never a fake number.</li>
     </ul>
     <h2>Agent access</h2>
     <p>Agents can read <a href="/llms.txt">llms.txt</a> and <a href="/skill.md">skill.md</a>. An agent must save a mark only on explicit instruction from a person, and only once per day for that person.</p>
