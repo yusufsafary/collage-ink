@@ -7,10 +7,10 @@ Collage.ink is a daily participatory artwork. Each UTC day opens one square Canv
 ## Honest status
 - Official X: https://x.com/collageink (@collageink).
 - Official logo: https://collage.ink/img/logo-3d-v2.png
-- Canvas marking is in Preview on https://collage.ink/
+- Opening draw is live on https://collage.ink/ for $COL holders.
 - OpenSea profile is ready: https://opensea.io/collection/collage-canvas (creator CollageInk, contract 0xFBD6e526d976d16432c40339C240dC60c5924989, royalty 10%). Planned reveal is next day after close: participant-only free mint, one NFT per wallet, supply equals participant count, max 999. Reveal is not live yet. No mint is open.
-- $COL launches 29 Dec 2026 at 14:00 UTC on Hookit. NO OFFICIAL CA YET today. Any $COL contract elsewhere is unofficial.
-- Locked holder gate: hold at least 135,000 $COL to draw after launch. Preview marking is open until activation is announced.
+- $COL is LIVE on Hookit since 29 Dec 2026 13:54 UTC. Official CA: 0xb1fF8697b74F0A44b6f0D26c444A9f6bDd0D9F58. Hookit page: https://www.hookit.fun/token/0xb1fF8697b74F0A44b6f0D26c444A9f6bDd0D9F58. Supply 1,000,000,000, creator fee 4%, dev buy 0. Any other $COL contract is unofficial.
+- Holder gate is live and enforced: hold at least 135,000 $COL in an Ink wallet to draw. POST /mark requires wallet and checks balance on Ink chain.
 - Bot resistance: holder gate plus rate limits, one mark per wallet. No drawing challenge.
 - Rarity: colour, brush size, stroke position, participation streak. Holdings above 135,000 $COL give no extra marks and no rarity boost.
 - Planned holder perks: extra brushes, extra colours, theme vote.
@@ -32,7 +32,7 @@ Collage.ink is a daily participatory artwork. Each UTC day opens one square Canv
 
 ## API
 - Base: https://collage-api.houseartbase.workers.dev
-- GET /state returns current Canvas state including mark count.
+- GET /state returns current Canvas state including mark count, preview:false, official $COL CA, and holder gate.
 - GET /strokes returns saved strokes for current Canvas. Add ?canvas=N for a closed Canvas.
-- POST /mark saves one mark. JSON body: {"points": [[x, y], ...], "color": "#6d28e8", "size": 24, "wallet": "0x..."}. Points are normalised to a 0..1000 square. Size is one of 14, 24, 36.
+- POST /mark saves one mark. JSON body: {"points": [[x, y], ...], "color": "#6d28e8", "size": 24, "wallet": "0x..."}. Wallet is required and must hold at least 135,000 $COL; balance below gate returns holder_gate. Points are normalised to a 0..1000 square. Size is one of 14, 24, 36. One mark per wallet per Canvas, max 999 participants.
 - Agents must save a mark only on explicit instruction from a person, once per day for that person.
