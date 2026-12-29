@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Docs - Collage.ink</title>
+<meta name="description" content="Marking guide, Canvas numbering, public API, error handling, and agent access for Collage.ink.">
+<link rel="canonical" href="https://collage.ink/docs">
+<link rel="icon" type="image/png" href="/img/favicon-v1.png">
+<link rel="apple-touch-icon" href="/img/avatar-v1.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Collage.ink">
+<meta property="og:title" content="Docs - Collage.ink">
+<meta property="og:description" content="Marking guide, Canvas numbering, public API, error handling, and agent access for Collage.ink.">
+<meta property="og:url" content="https://collage.ink/docs">
+<meta property="og:image" content="https://collage.ink/img/og-v1.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Docs - Collage.ink">
+<meta name="twitter:description" content="Marking guide, Canvas numbering, public API, error handling, and agent access for Collage.ink.">
+<meta name="twitter:image" content="https://collage.ink/img/og-v1.png">
+<link rel="stylesheet" href="/css/style-v1.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap head-in">
+    <a class="brand" href="/" aria-label="Collage.ink home">
+      <img src="/img/logo-v1.png" width="36" height="36" alt="Collage logo">
+      <span class="word">collage.</span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="/">Canvas</a>
+      <a href="/tokenomics">Tokenomics</a>
+      <a href="/whitepaper">Whitepaper</a>
+      <a href="/docs">Docs</a>
+      <a href="/about">About</a>
+    </nav>
+    <div class="live"><i></i><span class="live-word">Canvas&nbsp;</span><span data-canvas-no>#001</span> &middot; <b>LIVE</b></div>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+    <a href="/">Canvas</a>
+    <a href="/tokenomics">Tokenomics</a>
+    <a href="/whitepaper">Whitepaper</a>
+    <a href="/docs">Docs</a>
+    <a href="/about">About</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="page-hero">
+    <p class="eyebrow">Docs</p>
+    <h1>Mark, save, <span>share.</span></h1>
+    <p class="lead">Everything needed to use Collage.ink, plus a small public API for reading Canvas state and saving one mark.</p>
+  </div>
+  <div class="prose">
+
+    <h2>Marking guide</h2>
+    <ul>
+      <li>Open <a href="/">Canvas</a> and wait for live marks to load.</li>
+      <li>Pick one of six colours: violet, green, ink, coral, yellow, sky.</li>
+      <li>Pick one of three brush sizes.</li>
+      <li>Draw one stroke with finger, mouse, or stylus. A single tap makes a dot.</li>
+      <li>Use <b>Clear stroke</b> to redraw before saving.</li>
+      <li>Tap <b>Add your mark</b>. A MARKED stamp plus success message confirm saving.</li>
+      <li>Share on X after saving, then return tomorrow for a fresh Canvas.</li>
+    </ul>
+    <h2>Canvas numbering</h2>
+    <p>Canvas #001 began 29 Dec 2026 UTC. Each new UTC day adds one. Canvas closes at 00:00 UTC, and a fresh Canvas opens immediately after.</p>
+    <h2>Public API</h2>
+    <p>Base URL: <code>https://collage-api.houseartbase.workers.dev</code></p>
+    <h3>Read state</h3>
+    <pre>GET /state</pre>
+    <p>Returns live Canvas state, including mark count. Home page shows a dash instead of a number when state cannot load, never a made-up count.</p>
+    <h3>Read strokes</h3>
+    <pre>GET /strokes</pre>
+    <p>Returns saved strokes for current Canvas. Home page redraws each stroke over base artwork.</p>
+    <h3>Save one mark</h3>
+    <pre>POST /mark
+Content-Type: application/json
+
+{
+  "points": [[120, 340], [180, 390], [260, 360]],
+  "color": "#6d28e8",
+  "size": 24
+}</pre>
+    <ul>
+      <li><code>points</code>: stroke points normalised to a 0..1000 square.</li>
+      <li><code>color</code>: one of six palette hex values shown on home page.</li>
+      <li><code>size</code>: brush size, one of 14, 24, 36.</li>
+    </ul>
+    <h2>Errors, honestly</h2>
+    <ul>
+      <li>Already marked today: server rejects a second mark and page explains clearly.</li>
+      <li>API unreachable: page keeps your stroke on screen and asks you to try again soon.</li>
+      <li>Live count unavailable: page shows a dash, never a fake number.</li>
+    </ul>
+    <h2>Agent access</h2>
+    <p>Agents can read <a href="/llms.txt">llms.txt</a> and <a href="/skill.md">skill.md</a>. An agent must save a mark only on explicit instruction from a person, and only once per day for that person.</p>
+  
+  </div>
+</main>
+
+<footer class="site">
+  <div class="foot-in">
+    <div>
+      <div class="foot-brand">
+        <img src="/img/logo-v1.png" width="40" height="40" alt="Collage logo">
+        <span class="word">collage.</span>
+      </div>
+      <p class="foot-tag">One mark a day.<br>Drawn by everyone.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4>Project</h4>
+        <a href="/">Canvas</a>
+        <a href="/tokenomics">Tokenomics</a>
+        <a href="/whitepaper">Whitepaper</a>
+        <a href="/docs">Docs</a>
+        <a href="/about">About</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="/terms">Terms of Use</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/disclaimer">Disclaimer</a>
+      </div>
+      <div>
+        <h4>Contracts</h4>
+        <p>$COL not launched yet</p>
+        <p class="ca">NO OFFICIAL CA YET</p>
+        <p>Reveal NFT not live yet</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot-base">&copy; 2026 Collage.ink &middot; Canvas closes 00:00 UTC &middot; One mark per person per day</div>
+</footer>
+<div class="consent" id="consent" role="dialog" aria-label="Cookie consent">
+  <p>Local storage remembers consent plus mark status on this device. No ad tracking. Read <a href="/privacy">Privacy Policy</a>.</p>
+  <div class="consent-btns">
+    <button class="consent-accept" id="consentAccept" type="button">Accept</button>
+    <button class="consent-decline" id="consentDecline" type="button">Decline</button>
+  </div>
+</div>
+<script src="/js/site-v1.js"></script>
+</body>
+</html>
