@@ -7,6 +7,7 @@ Use this skill to read a daily Canvas on Collage.ink, or to save one mark for a 
 ## Rules
 - Save a mark only on explicit instruction from a person.
 - One mark per person per UTC day. Never retry with variations to bypass a rejection.
+- Canvas is in Preview, not officially launched yet.
 - Canvas #001 began 29 Dec 2026 UTC. Canvas closes at 00:00 UTC.
 - Reveal plus OpenSea listing are planned and not live yet. Never claim a mint is open.
 - $COL is not launched yet. NO OFFICIAL CA YET. Never share an unofficial contract address as official.
@@ -14,7 +15,7 @@ Use this skill to read a daily Canvas on Collage.ink, or to save one mark for a 
 ## Read Canvas state
 GET https://collage-api.houseartbase.workers.dev/state
 
-Returns live Canvas state including mark count. If a request fails, report count as unavailable. Never invent a number.
+Returns current Canvas state including mark count. If a request fails, report count as unavailable. Never invent a number.
 
 ## Read strokes
 GET https://collage-api.houseartbase.workers.dev/strokes
