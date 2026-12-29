@@ -6,12 +6,13 @@ Collage.ink is a daily participatory artwork. Each UTC day opens one square Canv
 
 ## Honest status
 - Canvas marking is in Preview on https://collage.ink/
-- Reveal plus OpenSea listing are planned for day after close, for everyone who marked. Reveal is not live yet. No mint is open.
+- OpenSea profile is ready: https://opensea.io/collection/collage-canvas (creator collage_ink, contract 0xFBD6e526d976d16432c40339C240dC60c5924989, royalty 10%). Reveal is planned for day after close, for everyone who marked. Reveal is not live yet. No mint is open.
 - $COL is not launched yet. NO OFFICIAL CA YET. Any $COL contract elsewhere is unofficial.
 - Planned holder perks: extra brushes, extra colours, theme vote. Perks never grant extra marks.
 
 ## Pages
 - Canvas: https://collage.ink/
+- OpenSea: https://opensea.io/collection/collage-canvas
 - Tokenomics: https://collage.ink/tokenomics
 - Whitepaper: https://collage.ink/whitepaper
 - Docs: https://collage.ink/docs
