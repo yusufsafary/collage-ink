@@ -20,7 +20,7 @@
 <meta name="twitter:image" content="https://collage.ink/img/og-v2.png">
 <meta name="twitter:site" content="@collageink">
 <meta name="twitter:creator" content="@collageink">
-<link rel="stylesheet" href="/css/style-v10.css">
+<link rel="stylesheet" href="/css/style-v11.css">
 </head>
 <body>
 <header class="site">
@@ -39,7 +39,7 @@
       <a href="/about">About</a>
     </nav>
     <a class="x-link" href="https://x.com/collageink" target="_blank" rel="noopener" aria-label="Collage on X, @collageink"><span aria-hidden="true">𝕏</span></a>
-    <div class="live"><i></i><span class="live-word">Canvas&nbsp;</span><span data-canvas-no>#001</span> &middot; <b>Preview</b></div>
+    <div class="live"><i></i><span class="live-word">Canvas&nbsp;</span><span data-canvas-no>#001</span> &middot; <b>Opening draw</b></div>
     <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
   </div>
   <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
@@ -57,24 +57,24 @@
   <div class="page-hero">
     <p class="eyebrow">Docs</p>
     <h1>Mark, save, <span>share.</span></h1>
-    <p class="lead">Preview guide, locked Canvas model, and a small public API for reading Canvas state and saving one mark.</p>
+    <p class="lead">Marking guide, locked Canvas model, and a small public API for reading Canvas state and saving one mark.</p>
   </div>
   <div class="prose">
 
     <h2>Marking guide</h2>
     <ul>
-      <li>Open <a href="/">Canvas</a> and wait for Preview marks to load. Preview marking is open now.</li>
+      <li>Open <a href="/">Canvas</a> and wait for marks to load. Opening draw is live for $COL holders.</li>
       <li>Pick one of six colours: violet, green, ink, coral, yellow, sky.</li>
       <li>Pick one of three brush sizes.</li>
       <li>Draw one stroke with finger, mouse, or stylus. A single tap makes a dot.</li>
       <li>Use <b>Clear stroke</b> to redraw before saving.</li>
       <li>Tap <b>Add your mark</b>. A MARKED stamp plus success message confirm saving.</li>
       <li>Use <b>Download PNG</b> or <b>Share on X</b> beside Canvas, then return tomorrow for a fresh Canvas.</li>
-      <li>After $COL launch, drawing needs a wallet holding at least <b>135,000 $COL</b>.</li>
+      <li>Enter an Ink wallet holding at least <b>135,000 $COL</b>. $COL is live on <a href="https://www.hookit.fun/token/0xb1fF8697b74F0A44b6f0D26c444A9f6bDd0D9F58" target="_blank" rel="noopener">Hookit</a>, official CA <b class="ca">0xb1fF8697b74F0A44b6f0D26c444A9f6bDd0D9F58</b>.</li>
     </ul>
     <h2>Locked Canvas model</h2>
     <ul>
-      <li><b>Holder gate:</b> 135,000 $COL minimum to draw after launch.</li>
+      <li><b>Holder gate:</b> 135,000 $COL minimum to draw, enforced live.</li>
       <li><b>Participant cap:</b> max 999 participants per Canvas, one stroke per wallet.</li>
       <li><b>Close:</b> 00:00 UTC. Artwork and participant list snapshot at close.</li>
       <li><b>Reveal:</b> next day on <a href="https://opensea.io/collection/collage-canvas" target="_blank" rel="noopener">OpenSea</a>, participant-only free mint, one NFT per wallet.</li>
@@ -88,7 +88,7 @@
     <p>Base URL: <code>https://collage-api.houseartbase.workers.dev</code></p>
     <h3>Read state</h3>
     <pre>GET /state</pre>
-    <p>Returns current Canvas state, including mark count. Home page shows a dash instead of a number when state cannot load, never a made-up count.</p>
+    <p>Returns current Canvas state, including mark count, official $COL CA, and holder gate. Home page shows a dash instead of a number when state cannot load, never a made-up count.</p>
     <h3>Read strokes</h3>
     <pre>GET /strokes</pre>
     <p>Returns saved strokes for current Canvas. Home page redraws each stroke over base artwork.</p>
@@ -99,18 +99,20 @@ Content-Type: application/json
 {
   "points": [[120, 340], [180, 390], [260, 360]],
   "color": "#6d28e8",
-  "size": 24
+  "size": 24,
+  "wallet": "0x..."
 }</pre>
     <ul>
       <li><code>points</code>: stroke points normalised to a 0..1000 square.</li>
       <li><code>color</code>: one of six palette hex values shown on home page.</li>
       <li><code>size</code>: brush size, one of 14, 24, 36.</li>
+      <li><code>wallet</code>: required Ink wallet holding at least 135,000 $COL (CA <code>0xb1fF8697b74F0A44b6f0D26c444A9f6bDd0D9F58</code>). Balance is checked on Ink chain before saving. One mark per wallet per Canvas.</li>
     </ul>
     <h2>Errors, honestly</h2>
     <ul>
       <li>Already marked today: server rejects a second mark and page explains clearly.</li>
-      <li>Canvas full: planned cap is 999 participants. A full Canvas accepts no further marks.</li>
-      <li>Holder gate: planned after $COL launch. Preview API does not enforce 135,000 $COL yet.</li>
+      <li>Canvas full: cap is 999 participants. A full Canvas accepts no further marks (<code>canvas_full</code>).</li>
+      <li>Holder gate: missing or invalid wallet returns <code>invalid_wallet</code>; balance below 135,000 $COL returns <code>holder_gate</code>. No mark is saved.</li>
       <li>API unreachable: page keeps your stroke on screen and asks you to try again soon.</li>
       <li>Mark count unavailable: page shows a dash, never a fake number.</li>
     </ul>
@@ -148,8 +150,8 @@ Content-Type: application/json
       </div>
       <div>
         <h4>Contracts</h4>
-        <p>$COL not launched yet</p>
-        <p class="ca">NO OFFICIAL CA YET</p>
+        <p><a href="https://www.hookit.fun/token/0xb1fF8697b74F0A44b6f0D26c444A9f6bDd0D9F58" target="_blank" rel="noopener">$COL live on Hookit</a></p>
+        <p class="ca">0xb1fF8697b74F0A44b6f0D26c444A9f6bDd0D9F58</p>
         <a href="https://opensea.io/collection/collage-canvas" target="_blank" rel="noopener">Collage Canvas on OpenSea</a>
         <p class="ca">NFT 0xFBD6...4989</p>
       </div>
