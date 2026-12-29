@@ -8,9 +8,11 @@ Use this skill to read a daily Canvas on Collage.ink, or to save one mark for a 
 - Save a mark only on explicit instruction from a person.
 - One mark per person per UTC day. Never retry with variations to bypass a rejection.
 - Canvas is in Preview, not officially launched yet.
-- Canvas #001 began 29 Dec 2026 UTC. Canvas closes at 00:00 UTC.
+- Canvas #001 began 29 Dec 2026 UTC. Canvas closes at 00:00 UTC. Max 999 participants, one stroke per wallet.
 - Official X: https://x.com/collageink (@collageink).
-- OpenSea profile is ready: https://opensea.io/collection/collage-canvas. Reveal is planned and not live yet. Never claim a mint is open.
+- OpenSea profile is ready: https://opensea.io/collection/collage-canvas. Planned reveal is next day after close, participant-only free mint, one NFT per wallet, supply equals participant count. Reveal is not live yet. Never claim a mint is open.
+- Locked holder gate after $COL launch: 135,000 $COL minimum to draw. Preview API does not enforce holder gate yet.
+- Rarity signals: colour, brush size, stroke position, participation streak.
 - $COL is not launched yet. NO OFFICIAL CA YET. Never share an unofficial contract address as official.
 
 ## Read Canvas state
@@ -36,7 +38,7 @@ Content-Type: application/json
 - points: stroke points normalised to a 0..1000 square.
 - color: one of #6d28e8, #8fe388, #1d1430, #ff6b4a, #ffd166, #4cc9f0.
 - size: one of 14, 24, 36.
-- wallet: optional Ink wallet, recorded only for a future reveal. Never required.
+- wallet: optional during Preview, recorded for reveal eligibility. After holder gate activation, wallet holding at least 135,000 $COL will be required to draw.
 
 ## Responses
 - Success: confirm marking, name Canvas number, offer share text for X.
