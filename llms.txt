@@ -6,6 +6,7 @@ Collage.ink is a daily participatory artwork. Each UTC day opens one square Canv
 
 ## Honest status
 - Official X: https://x.com/collageink (@collageink).
+- Official logo: https://collage.ink/img/logo-3d-v2.png
 - Canvas marking is in Preview on https://collage.ink/
 - OpenSea profile is ready: https://opensea.io/collection/collage-canvas (creator CollageInk, contract 0xFBD6e526d976d16432c40339C240dC60c5924989, royalty 10%). Planned reveal is next day after close: participant-only free mint, one NFT per wallet, supply equals participant count, max 999. Reveal is not live yet. No mint is open.
 - $COL launches 29 Dec 2026 at 14:00 UTC on Hookit. NO OFFICIAL CA YET today. Any $COL contract elsewhere is unofficial.
