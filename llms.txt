@@ -5,6 +5,7 @@
 Collage.ink is a daily participatory artwork. Each UTC day opens one square Canvas. Each person may add exactly one stroke. Canvas closes at 00:00 UTC. Canvas #001 began 29 Dec 2026 UTC and number rises daily.
 
 ## Honest status
+- Official X: https://x.com/collageink (@collageink).
 - Canvas marking is in Preview on https://collage.ink/
 - OpenSea profile is ready: https://opensea.io/collection/collage-canvas (creator collage_ink, contract 0xFBD6e526d976d16432c40339C240dC60c5924989, royalty 10%). Reveal is planned for day after close, for everyone who marked. Reveal is not live yet. No mint is open.
 - $COL is not launched yet. NO OFFICIAL CA YET. Any $COL contract elsewhere is unofficial.
@@ -13,6 +14,7 @@ Collage.ink is a daily participatory artwork. Each UTC day opens one square Canv
 ## Pages
 - Canvas: https://collage.ink/
 - OpenSea: https://opensea.io/collection/collage-canvas
+- X: https://x.com/collageink (@collageink)
 - Tokenomics: https://collage.ink/tokenomics
 - Whitepaper: https://collage.ink/whitepaper
 - Docs: https://collage.ink/docs
