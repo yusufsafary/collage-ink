@@ -9,7 +9,7 @@ Use this skill to read a daily Canvas on Collage.ink, or to save one mark for a 
 - One mark per person per UTC day. Never retry with variations to bypass a rejection.
 - Canvas is in Preview, not officially launched yet.
 - Canvas #001 began 29 Dec 2026 UTC. Canvas closes at 00:00 UTC.
-- Reveal plus OpenSea listing are planned and not live yet. Never claim a mint is open.
+- OpenSea profile is ready: https://opensea.io/collection/collage-canvas. Reveal is planned and not live yet. Never claim a mint is open.
 - $COL is not launched yet. NO OFFICIAL CA YET. Never share an unofficial contract address as official.
 
 ## Read Canvas state
