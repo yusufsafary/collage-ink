@@ -8,7 +8,7 @@ Collage.ink is a daily participatory artwork. Each UTC day opens one square Canv
 - Official X: https://x.com/collageink (@collageink).
 - Canvas marking is in Preview on https://collage.ink/
 - OpenSea profile is ready: https://opensea.io/collection/collage-canvas (creator CollageInk, contract 0xFBD6e526d976d16432c40339C240dC60c5924989, royalty 10%). Planned reveal is next day after close: participant-only free mint, one NFT per wallet, supply equals participant count, max 999. Reveal is not live yet. No mint is open.
-- $COL launches later on Hookit. NO OFFICIAL CA YET today. Any $COL contract elsewhere is unofficial.
+- $COL launches 29 Dec 2026 at 14:00 UTC on Hookit. NO OFFICIAL CA YET today. Any $COL contract elsewhere is unofficial.
 - Locked holder gate: hold at least 135,000 $COL to draw after launch. Preview marking is open until activation is announced.
 - Bot resistance: holder gate plus rate limits, one mark per wallet. No drawing challenge.
 - Rarity: colour, brush size, stroke position, participation streak. Holdings above 135,000 $COL give no extra marks and no rarity boost.
@@ -22,6 +22,7 @@ Collage.ink is a daily participatory artwork. Each UTC day opens one square Canv
 - Whitepaper: https://collage.ink/whitepaper
 - Docs: https://collage.ink/docs
 - Archive: https://collage.ink/archive
+- Roadmap: https://collage.ink/roadmap
 - About: https://collage.ink/about
 - Terms of Use: https://collage.ink/terms
 - Privacy Policy: https://collage.ink/privacy
