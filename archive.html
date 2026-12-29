@@ -20,7 +20,7 @@
 <meta name="twitter:image" content="https://collage.ink/img/og-v1.png">
 <meta name="twitter:site" content="@collageink">
 <meta name="twitter:creator" content="@collageink">
-<link rel="stylesheet" href="/css/style-v8.css">
+<link rel="stylesheet" href="/css/style-v9.css">
 </head>
 <body>
 <header class="site">
@@ -63,7 +63,10 @@
     <button id="prevBtn" type="button">&larr; Older</button>
     <span class="cur" id="curLabel">Canvas #001</span>
     <button id="nextBtn" type="button">Newer &rarr;</button>
-    <button id="dlBtn" type="button">Download PNG</button>
+  </div>
+  <div class="archive-actions">
+    <button id="dlBtn" type="button"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 21h16"/></svg>Download PNG</button>
+    <a class="archive-share" id="shareBtn" href="https://x.com/intent/post" target="_blank" rel="noopener" aria-label="Share Canvas on X"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.451-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z"/></svg>Share on X</a>
   </div>
   <p class="status" id="status" role="status" aria-live="polite"></p>
   <div class="stage" style="max-width:640px">
@@ -118,6 +121,6 @@
   </div>
 </div>
 <script src="/js/site-v2.js"></script>
-<script src="/js/archive-v1.js"></script>
+<script src="/js/archive-v2.js"></script>
 </body>
 </html>
