@@ -20,7 +20,7 @@ Returns current Canvas state including mark count. If a request fails, report co
 ## Read strokes
 GET https://collage-api.houseartbase.workers.dev/strokes
 
-Returns saved strokes for current Canvas. Each stroke carries points, color, and size.
+Returns saved strokes for current Canvas. Add ?canvas=N for a closed Canvas. Each stroke carries points, color, and size.
 
 ## Save one mark
 POST https://collage-api.houseartbase.workers.dev/mark
@@ -35,6 +35,7 @@ Content-Type: application/json
 - points: stroke points normalised to a 0..1000 square.
 - color: one of #6d28e8, #8fe388, #1d1430, #ff6b4a, #ffd166, #4cc9f0.
 - size: one of 14, 24, 36.
+- wallet: optional Ink wallet, recorded only for a future reveal. Never required.
 
 ## Responses
 - Success: confirm marking, name Canvas number, offer share text for X.
