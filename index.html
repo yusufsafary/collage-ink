@@ -21,7 +21,7 @@
 <meta name="twitter:site" content="@collageink">
 <meta name="twitter:creator" content="@collageink">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Collage.ink","url":"https://collage.ink/","logo":"https://collage.ink/img/logo-3d-v2.png","sameAs":["https://x.com/collageink","https://opensea.io/collection/collage-canvas"]}</script>
-<link rel="stylesheet" href="/css/style-v11.css">
+<link rel="stylesheet" href="/css/style-v12.css">
 </head>
 <body>
 <header class="site">
@@ -61,8 +61,12 @@
       <h1>One mark a day.<span>Drawn by everyone.</span></h1>
       <p class="sub">Add one stroke. It stays forever.</p>
       <div class="meta">
-        <span><b id="count">-</b> / 999 marks</span>
+        <span><b id="count">1</b> / 999 marks</span>
         <span>closes <b id="cd">00:00 UTC</b></span>
+      </div>
+      <div class="ca-bar" aria-label="Official contract address">
+        <div class="ca-top"><span class="ca-dot" aria-hidden="true"></span><span>$COL live on <a href="https://www.hookit.fun/token/0xb1fF8697b74F0A44b6f0D26c444A9f6bDd0D9F58" target="_blank" rel="noopener">Hookit</a></span></div>
+        <p class="ca">CA: 0xb1fF8697b74F0A44b6f0D26c444A9f6bDd0D9F58</p>
       </div>
       <div class="model-strip" aria-label="Canvas model">
         <div><b>135,000</b><span>$COL holder gate, live now</span></div>
@@ -71,7 +75,7 @@
       </div>
     </div>
     <div class="stage-col">
-      <div class="plate-label"><span>Plate <b data-canvas-no>#001</b></span><span>Opening draw</span></div>
+      <div class="plate-label"><span>Plate <b data-canvas-no>#001</b></span><span id="markLiveLabel">1 mark live</span></div>
       <div class="stage">
         <canvas id="board" width="1000" height="1000" aria-label="Canvas drawing area"></canvas>
         <div class="stamp" id="stamp">MARKED &#10003;</div>
@@ -263,6 +267,6 @@
   </div>
 </div>
 <script src="/js/site-v2.js"></script>
-<script src="/js/app-v6.js"></script>
+<script src="/js/app-v7.js"></script>
 </body>
 </html>
