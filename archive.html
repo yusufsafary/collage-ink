@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Archive - Collage.ink</title>
+<meta name="description" content="Why Collage.ink exists, design principles, and honest current status.">
+<link rel="canonical" href="https://collage.ink/archive">
+<link rel="icon" type="image/png" href="/img/favicon-v1.png">
+<link rel="apple-touch-icon" href="/img/avatar-v1.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Collage.ink">
+<meta property="og:title" content="Archive - Collage.ink">
+<meta property="og:description" content="Why Collage.ink exists, design principles, and honest current status.">
+<meta property="og:url" content="https://collage.ink/archive">
+<meta property="og:image" content="https://collage.ink/img/og-v1.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Archive - Collage.ink">
+<meta name="twitter:description" content="Why Collage.ink exists, design principles, and honest current status.">
+<meta name="twitter:image" content="https://collage.ink/img/og-v1.png">
+<link rel="stylesheet" href="/css/style-v2.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap head-in">
+    <a class="brand" href="/" aria-label="Collage.ink home">
+      <img src="/img/logo-v1.png" width="36" height="36" alt="Collage logo">
+      <span class="word">collage.</span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="/">Canvas</a>
+      <a href="/tokenomics">Tokenomics</a>
+      <a href="/whitepaper">Whitepaper</a>
+      <a href="/docs">Docs</a>
+        <a href="/archive">Archive</a>
+      <a href="/about">About</a>
+    </nav>
+    <div class="live"><i></i><span class="live-word">Canvas&nbsp;</span><span data-canvas-no>#001</span> &middot; <b>Preview</b></div>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+    <a href="/">Canvas</a>
+    <a href="/tokenomics">Tokenomics</a>
+    <a href="/whitepaper">Whitepaper</a>
+    <a href="/docs">Docs</a>
+    <a href="/archive">Archive</a>
+    <a href="/about">About</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="page-hero">
+    <p class="eyebrow">Archive</p>
+    <h1>Closed Canvases, <span>plate by plate.</span></h1>
+    <p class="lead">Every closed Canvas stays readable here. Marks load from a public API, exactly as saved.</p>
+  </div>
+  <div class="archive-nav">
+    <button id="prevBtn" type="button">&larr; Older</button>
+    <span class="cur" id="curLabel">Canvas #001</span>
+    <button id="nextBtn" type="button">Newer &rarr;</button>
+    <button id="dlBtn" type="button">Download PNG</button>
+  </div>
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+  <div class="stage" style="max-width:640px">
+    <canvas id="board" width="1000" height="1000" aria-label="Archived Canvas"></canvas>
+  </div>
+  <p class="note" id="metaLine"></p>
+</main>
+
+<footer class="site">
+  <div class="foot-in">
+    <div>
+      <div class="foot-brand">
+        <img src="/img/logo-v1.png" width="40" height="40" alt="Collage logo">
+        <span class="word">collage.</span>
+      </div>
+      <p class="foot-tag">One mark a day.<br>Drawn by everyone.</p>
+    </div>
+    <div class="foot-cols">
+      <div>
+        <h4>Project</h4>
+        <a href="/">Canvas</a>
+        <a href="/tokenomics">Tokenomics</a>
+        <a href="/whitepaper">Whitepaper</a>
+        <a href="/docs">Docs</a>
+        <a href="/archive">Archive</a>
+        <a href="/about">About</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="/terms">Terms of Use</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/disclaimer">Disclaimer</a>
+      </div>
+      <div>
+        <h4>Contracts</h4>
+        <p>$COL not launched yet</p>
+        <p class="ca">NO OFFICIAL CA YET</p>
+        <p>Reveal NFT not live yet</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot-base">&copy; 2026 Collage.ink &middot; Canvas closes 00:00 UTC &middot; One mark per person per day</div>
+</footer>
+<div class="consent" id="consent" role="dialog" aria-label="Cookie consent">
+  <p>Local storage remembers consent plus mark status on this device. No ad tracking. Read <a href="/privacy">Privacy Policy</a>.</p>
+  <div class="consent-btns">
+    <button class="consent-accept" id="consentAccept" type="button">Accept</button>
+    <button class="consent-decline" id="consentDecline" type="button">Decline</button>
+  </div>
+</div>
+<script src="/js/site-v1.js"></script>
+<script src="/js/archive-v1.js"></script>
+</body>
+</html>
