@@ -20,7 +20,7 @@
 <meta name="twitter:image" content="https://collage.ink/img/og-v1.png">
 <meta name="twitter:site" content="@collageink">
 <meta name="twitter:creator" content="@collageink">
-<link rel="stylesheet" href="/css/style-v6.css">
+<link rel="stylesheet" href="/css/style-v7.css">
 </head>
 <body>
 <header class="site">
@@ -56,19 +56,30 @@
   <div class="page-hero">
     <p class="eyebrow">Docs</p>
     <h1>Mark, save, <span>share.</span></h1>
-    <p class="lead">Everything needed to use Collage.ink, plus a small public API for reading Canvas state and saving one mark.</p>
+    <p class="lead">Preview guide, locked Canvas model, and a small public API for reading Canvas state and saving one mark.</p>
   </div>
   <div class="prose">
 
     <h2>Marking guide</h2>
     <ul>
-      <li>Open <a href="/">Canvas</a> and wait for Preview marks to load.</li>
+      <li>Open <a href="/">Canvas</a> and wait for Preview marks to load. Preview marking is open now.</li>
       <li>Pick one of six colours: violet, green, ink, coral, yellow, sky.</li>
       <li>Pick one of three brush sizes.</li>
       <li>Draw one stroke with finger, mouse, or stylus. A single tap makes a dot.</li>
       <li>Use <b>Clear stroke</b> to redraw before saving.</li>
       <li>Tap <b>Add your mark</b>. A MARKED stamp plus success message confirm saving.</li>
       <li>Share on X after saving, then return tomorrow for a fresh Canvas.</li>
+      <li>After $COL launch, drawing needs a wallet holding at least <b>135,000 $COL</b>.</li>
+    </ul>
+    <h2>Locked Canvas model</h2>
+    <ul>
+      <li><b>Holder gate:</b> 135,000 $COL minimum to draw after launch.</li>
+      <li><b>Participant cap:</b> max 999 participants per Canvas, one stroke per wallet.</li>
+      <li><b>Close:</b> 00:00 UTC. Artwork and participant list snapshot at close.</li>
+      <li><b>Reveal:</b> next day on <a href="https://opensea.io/collection/collage-canvas" target="_blank" rel="noopener">OpenSea</a>, participant-only free mint, one NFT per wallet.</li>
+      <li><b>Supply:</b> equals participant count, never above 999.</li>
+      <li><b>Rarity:</b> colour, brush size, stroke position, and participation streak.</li>
+      <li><b>Bot resistance:</b> holder gate plus rate limits. No drawing challenge.</li>
     </ul>
     <h2>Canvas numbering</h2>
     <p>Canvas #001 began 29 Dec 2026 UTC. Each new UTC day adds one. Canvas closes at 00:00 UTC, and a fresh Canvas opens immediately after.</p>
@@ -97,6 +108,8 @@ Content-Type: application/json
     <h2>Errors, honestly</h2>
     <ul>
       <li>Already marked today: server rejects a second mark and page explains clearly.</li>
+      <li>Canvas full: planned cap is 999 participants. A full Canvas accepts no further marks.</li>
+      <li>Holder gate: planned after $COL launch. Preview API does not enforce 135,000 $COL yet.</li>
       <li>API unreachable: page keeps your stroke on screen and asks you to try again soon.</li>
       <li>Mark count unavailable: page shows a dash, never a fake number.</li>
     </ul>
@@ -142,7 +155,7 @@ Content-Type: application/json
       </div>
     </div>
   </div>
-  <div class="foot-base">&copy; 2026 Collage.ink &middot; Canvas closes 00:00 UTC &middot; One mark per person per day</div>
+  <div class="foot-base">&copy; 2026 Collage.ink &middot; Canvas closes 00:00 UTC &middot; Max 999 participants &middot; One mark each</div>
 </footer>
 <div class="consent" id="consent" role="dialog" aria-label="Cookie consent">
   <p>Local storage remembers consent plus mark status on this device. No ad tracking. Read <a href="/privacy">Privacy Policy</a>.</p>
