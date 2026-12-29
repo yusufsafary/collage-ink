@@ -4,24 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Collage.ink - One mark a day. Drawn by everyone.</title>
-<meta name="description" content="Add one stroke to a shared daily Canvas. Canvas closes 00:00 UTC. Reveal planned, $COL not launched yet.">
+<meta name="description" content="One stroke a day, max 999 participants. Holder gate is 135,000 $COL after launch. Canvas closes 00:00 UTC, reveal planned on OpenSea.">
 <link rel="canonical" href="https://collage.ink/">
 <link rel="icon" type="image/png" href="/img/favicon-v1.png">
 <link rel="apple-touch-icon" href="/img/avatar-v1.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Collage.ink">
 <meta property="og:title" content="Collage.ink - One mark a day. Drawn by everyone.">
-<meta property="og:description" content="Add one stroke to a shared daily Canvas. Canvas closes 00:00 UTC. Reveal planned, $COL not launched yet.">
+<meta property="og:description" content="One stroke a day, max 999 participants. Holder gate is 135,000 $COL after launch. Canvas closes 00:00 UTC, reveal planned on OpenSea.">
 <meta property="og:url" content="https://collage.ink/">
 <meta property="og:image" content="https://collage.ink/img/og-v1.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Collage.ink - One mark a day. Drawn by everyone.">
-<meta name="twitter:description" content="Add one stroke to a shared daily Canvas. Canvas closes 00:00 UTC. Reveal planned, $COL not launched yet.">
+<meta name="twitter:description" content="One stroke a day, max 999 participants. Holder gate is 135,000 $COL after launch. Canvas closes 00:00 UTC, reveal planned on OpenSea.">
 <meta name="twitter:image" content="https://collage.ink/img/og-v1.png">
 <meta name="twitter:site" content="@collageink">
 <meta name="twitter:creator" content="@collageink">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Collage.ink","url":"https://collage.ink/","logo":"https://collage.ink/img/logo-v1.png","sameAs":["https://x.com/collageink","https://opensea.io/collection/collage-canvas"]}</script>
-<link rel="stylesheet" href="/css/style-v6.css">
+<link rel="stylesheet" href="/css/style-v7.css">
 </head>
 <body>
 <header class="site">
@@ -60,8 +60,13 @@
       <h1>One mark a day.<span>Drawn by everyone.</span></h1>
       <p class="sub">Add one stroke. It stays forever.</p>
       <div class="meta">
-        <span><b id="count">-</b> marks</span>
+        <span><b id="count">-</b> / 999 marks</span>
         <span>closes <b id="cd">00:00 UTC</b></span>
+      </div>
+      <div class="model-strip" aria-label="Canvas model">
+        <div><b>135,000</b><span>$COL holder gate after launch</span></div>
+        <div><b>999</b><span>participants max per Canvas</span></div>
+        <div><b>1 NFT</b><span>free mint per participant wallet</span></div>
       </div>
     </div>
     <div class="stage-col">
@@ -78,7 +83,7 @@
       <div class="wallet-row">
         <label for="wallet">Ink wallet for reveal (optional)</label>
         <input id="wallet" type="text" inputmode="text" autocomplete="off" spellcheck="false" placeholder="0x...">
-        <p>Optional. Recorded only so a future reveal can find participants. Never required to mark.</p>
+        <p>Preview marking is open now. After $COL launch, drawing needs a wallet holding at least 135,000 $COL. Wallet also records reveal eligibility.</p>
       </div>
       <button class="add" id="addBtn" type="button">Add your mark <span aria-hidden="true">+</span></button>
       <div class="row-actions">
@@ -87,8 +92,8 @@
         <a class="share-btn" id="shareBtn" href="https://x.com/intent/post" target="_blank" rel="noopener">Share on X</a>
       </div>
       <p class="status" id="status" role="status" aria-live="polite"></p>
-      <p class="note">Reveal is planned for tomorrow, for everyone who marked. <a href="https://opensea.io/collection/collage-canvas" target="_blank" rel="noopener">Collage Canvas profile on OpenSea</a> is ready. Reveal and mint are not live yet.<br>
-      <b>$COL</b> is not launched yet. Planned holder perks: extra brushes, extra colours, theme vote.</p>
+      <p class="note"><b>Preview is open now.</b> $COL launches later on Hookit. After launch, holders of at least <b>135,000 $COL</b> can draw, with max <b>999 participants</b> per Canvas.<br>
+      Canvas closes <b>00:00 UTC</b>. Reveal follows next day on <a href="https://opensea.io/collection/collage-canvas" target="_blank" rel="noopener">OpenSea</a>: participants mint free, one NFT per wallet, supply equals participant count. Reveal and mint are not live yet.</p>
       <div class="platform-strip" aria-label="Chain, launchpad, and reveal platform">
         <div class="platform-track">
         <div class="platform-group">
@@ -127,18 +132,37 @@
   <section class="block" id="how">
     <p class="eyebrow">How it works</p>
     <h2>One stroke. <span>Shared forever.</span></h2>
-    <p class="lead">Collage.ink is a living artwork built from small human gestures. Nobody owns a whole Canvas. Everyone leaves one visible trace, and every trace matters equally.</p>
+    <p class="lead">Preview marking is open now. Locked model begins after $COL launch: holder access, strict participant cap, one equal stroke each, then a participant-only OpenSea reveal.</p>
     <div class="ledger">
       <article><span class="no">01</span><div>
-        <h3>Draw</h3>
-        <p>Pick one of six colours and one of three brush sizes. Draw a single stroke anywhere on Canvas <span data-canvas-no>#001</span>. A tap counts as a dot.</p></div></article>
+        <h3>Hold 135,000 $COL</h3>
+        <p>After $COL launch on Hookit, a wallet holding at least <b>135,000 $COL</b> can draw. Holder gate plus rate limits resist bots. No drawing challenge is used.</p></div></article>
       <article><span class="no">02</span><div>
-        <h3>Add your mark</h3>
-        <p>Tap <b>Add your mark</b> and your stroke joins every stroke already saved today. One mark per person per day keeps each Canvas honest.</p></div></article>
+        <h3>Draw one stroke</h3>
+        <p>Pick a colour and brush size, then add one stroke. Each Canvas accepts max <b>999 participants</b>, one mark per wallet per day. A tap counts as a dot.</p></div></article>
       <article><span class="no">03</span><div>
-        <h3>Come back tomorrow</h3>
-        <p>Canvas closes at <b>00:00 UTC</b>. A fresh Canvas opens with a new number. Canvas #001 began 29 Dec 2026 UTC.</p></div></article>
+        <h3>Canvas closes</h3>
+        <p>Canvas closes at <b>00:00 UTC</b>. A fresh Canvas opens with a new number. Participant list and final artwork are snapshotted at close.</p></div></article>
+      <article><span class="no">04</span><div>
+        <h3>Reveal on OpenSea</h3>
+        <p>Reveal follows next day. Participants mint <b>free</b>, one NFT per wallet. Supply equals participant count, never above 999. Non-participants cannot mint that Canvas.</p></div></article>
     </div>
+  </section>
+
+  <section class="block" id="model">
+    <p class="eyebrow">Locked model</p>
+    <h2>Small Canvas. <span>Clear rules.</span></h2>
+    <div class="model-grid">
+      <article><span class="value">135,000</span><h3>$COL to draw</h3><p>Minimum holding after $COL launch. Preview stays open until launch activation is announced.</p></article>
+      <article><span class="value">999</span><h3>Participants max</h3><p>Canvas fills at 999 marks. One wallet gets one stroke, regardless of larger holdings.</p></article>
+      <article><span class="value">00:00</span><h3>UTC close</h3><p>Artwork and participant snapshot lock at midnight UTC. A new Canvas opens right after.</p></article>
+      <article><span class="value">1 : 1</span><h3>Supply rule</h3><p>100 participants means supply 100. 999 participants means supply 999. No extra mint supply.</p></article>
+    </div>
+    <p class="lead">Rarity reads participation itself, not wallet size. Four signals shape each participant NFT:</p>
+    <div class="rarity-row" aria-label="Rarity signals">
+      <span><i></i>Colour</span><span><i></i>Brush size</span><span><i></i>Stroke position</span><span><i></i>Participation streak</span>
+    </div>
+    <p class="model-note"><b>Bot resistance stays simple:</b> 135,000 $COL holder gate, one mark per wallet, and rate limits. No drawing challenge, no extra marks for larger holders.</p>
   </section>
 
   <section class="block">
@@ -149,9 +173,9 @@
       <ul>
         <li><b>Canvas is in Preview.</b> Drawing, saving, mark count, and countdown run on this page.</li>
         <li><b>Official X is live.</b> Follow <a href="https://x.com/collageink" target="_blank" rel="noopener">@collageink</a> for Canvas openings, closes, and reveal news.</li>
-        <li><b>OpenSea profile is ready.</b> <a href="https://opensea.io/collection/collage-canvas" target="_blank" rel="noopener">Collage Canvas on OpenSea</a> is prepared early. Reveal is planned for tomorrow, for everyone who marked. No mint is open today.</li>
+        <li><b>OpenSea profile is ready.</b> <a href="https://opensea.io/collection/collage-canvas" target="_blank" rel="noopener">Collage Canvas on OpenSea</a> is prepared early. Planned reveal is next day after close, participant-only, free mint, one per wallet. No mint is open today.</li>
         <li><b>$COL is not launched yet.</b> <span class="ca">NO OFFICIAL CA YET</span>. Any contract claiming $COL today is unofficial.</li>
-        <li><b>Holder perks are a plan.</b> Extra brushes, extra colours, and theme vote arrive only after a real $COL launch.</li>
+        <li><b>Holder gate is locked.</b> Drawing needs 135,000 $COL after launch, max 999 participants per Canvas. Extra brushes, extra colours, and theme vote remain planned perks.</li>
       </ul>
     </div>
   </section>
@@ -159,7 +183,7 @@
   <section class="block">
     <p class="eyebrow">Why one mark</p>
     <h2>Scarcity, <span>without noise.</span></h2>
-    <p class="lead">Unlimited drawing becomes spam. One mark per day turns a tiny gesture into a ritual: choose a colour, choose a place, commit. Thousands of small decisions become one artwork nobody could draw alone.</p>
+    <p class="lead">Unlimited drawing becomes spam. One mark per day turns a tiny gesture into a ritual: choose a colour, choose a place, commit. Up to 999 small decisions become one artwork nobody could draw alone.</p>
     <div class="ledger">
       <article><span class="no">A</span><div>
         <h3>Equal weight</h3>
@@ -177,9 +201,12 @@
     <p class="eyebrow">Questions</p>
     <h2>Before you <span>mark.</span></h2>
     <div class="faq">
-      <details><summary>Do I need a wallet?</summary><p>No. Marking works without a wallet. Adding an Ink wallet is optional and only helps a future reveal find participants.</p></details>
+      <details><summary>Do I need a wallet?</summary><p>Preview marking works without a wallet. After $COL launch, drawing needs an Ink wallet holding at least 135,000 $COL. Wallet also records reveal eligibility.</p></details>
+      <details><summary>How many participants can join?</summary><p>Max 999 participants per Canvas. One wallet can add one stroke per day. Larger holdings never buy extra marks.</p></details>
       <details><summary>Why one stroke only?</summary><p>One stroke per person per day keeps every participant equal and turns a small gesture into a daily ritual.</p></details>
       <details><summary>When does Canvas close?</summary><p>Canvas closes at 00:00 UTC. A fresh Canvas opens right after, with a new number.</p></details>
+      <details><summary>How does reveal supply work?</summary><p>Reveal is planned next day after close on OpenSea. Participants mint free, one NFT per wallet. Supply equals participant count: 100 participants means supply 100, capped at 999.</p></details>
+      <details><summary>What shapes rarity?</summary><p>Colour, brush size, stroke position, and participation streak. Wallet size beyond 135,000 $COL gives no rarity boost.</p></details>
       <details><summary>Is reveal live?</summary><p>No. <a href="https://opensea.io/collection/collage-canvas" target="_blank" rel="noopener">Collage Canvas profile on OpenSea</a> is ready, reveal is planned, and no mint is open today.</p></details>
       <details><summary>Is $COL launched?</summary><p>No. $COL is not launched yet and no official contract exists. Any contract claiming $COL today is unofficial.</p></details>
       <details><summary>Where are official updates?</summary><p>Official updates live on <a href="https://x.com/collageink" target="_blank" rel="noopener">X at @collageink</a> and on collage.ink. Verify every contract and mint link here first.</p></details>
@@ -224,7 +251,7 @@
       </div>
     </div>
   </div>
-  <div class="foot-base">&copy; 2026 Collage.ink &middot; Canvas closes 00:00 UTC &middot; One mark per person per day</div>
+  <div class="foot-base">&copy; 2026 Collage.ink &middot; Canvas closes 00:00 UTC &middot; Max 999 participants &middot; One mark each</div>
 </footer>
 <div class="consent" id="consent" role="dialog" aria-label="Cookie consent">
   <p>Local storage remembers consent plus mark status on this device. No ad tracking. Read <a href="/privacy">Privacy Policy</a>.</p>
